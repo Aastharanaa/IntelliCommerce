@@ -1,7 +1,7 @@
 [project]
-name = "retail-intelligence-platform"
+name = "intellicommerce"
 version = "1.0.0"
-description = "Warehouse, analytics, forecasting, inventory and recommendations on the UCI Online Retail II data"
+description = "AI-Powered Retail Analytics & Decision Intelligence Platform"
 requires-python = ">=3.11"
 
 [tool.pytest.ini_options]
