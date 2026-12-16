@@ -1,5 +1,6 @@
-# Retail Intelligence Platform
+# IntelliCommerce
 
+## AI-Powered Retail Analytics & Decision Intelligence Platform
 ![tests](https://github.com/S-Harshni/Retail-Intelligence-Platform/actions/workflows/ci.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.12-blue)
 ![sql](https://img.shields.io/badge/SQL-DuckDB-yellow)
