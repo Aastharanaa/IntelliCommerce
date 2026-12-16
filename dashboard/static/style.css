@@ -1,0 +1,51 @@
+/* ---------- Background ---------- */
+
+.stApp {
+    background: #f5f7fb;
+}
+
+/* ---------- KPI Cards ---------- */
+
+.metric-card {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+.metric-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0,0,0,.12);
+}
+
+/* ---------- Sidebar ---------- */
+
+section[data-testid="stSidebar"] {
+    background: #111827;
+}
+
+section[data-testid="stSidebar"] * {
+    color: white;
+}
+
+/* ---------- Charts ---------- */
+
+.element-container {
+    border-radius: 14px;
+}
+
+/* ---------- Titles ---------- */
+
+h1 {
+    color: #1f2937;
+    font-weight: 700;
+}
+
+h2 {
+    color: #374151;
+}
+
+h3 {
+    color: #4b5563;
+}
